@@ -1,0 +1,33 @@
+{
+  "name": "jewell-labs-extensions",
+  "version": "0.1.0",
+  "description": "Pi extension that records Apple Silicon package power for each turn, tool call, and shell command.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-power",
+    "macmon",
+    "apple-silicon"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jewell-labs/extensions.git"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/pi-power/index.js"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
